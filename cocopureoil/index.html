@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CocoPure Naturals</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-content">
+      <img src="https://5.imimg.com/data5/SELLER/Default/2024/4/406291250/YH/HJ/ZD/1737007/edible-cocunut-oil-500x500.jpg" alt="CocoPure Naturals Logo" class="logo">
+      <h1>Pure Goodness in Every Drop</h1>
+    </div>
+  </header>
+
+  <section class="products">
+    <h2>Our Products</h2>
+    <div class="product-list">
+
+      <!-- Cold Pressed Coconut Oil -->
+      <div class="product">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxWUHLM887smtIFpz_cMaMmdbLbg7Casa2YQ&s" alt="Cold Pressed Coconut Oil">
+        <h3>Cold Pressed Coconut Oil</h3>
+        <p>₹299 - 500ml</p>
+        <p>Natural, cold-pressed oil for daily use.</p>
+        <form action="add_to_cart.php" method="POST">
+          <input type="hidden" name="product" value="Cold Pressed Coconut Oil">
+          <input type="hidden" name="price" value="299">
+          <label for="qty1">Qty:</label>
+          <input type="number" id="qty1" name="quantity" value="1" min="1" required>
+          <button type="submit">Add to Cart</button>
+        </form>
+      </div>
+
+      <!-- Virgin Coconut Hair Oil -->
+      <div class="product">
+        <img src="https://m.media-amazon.com/images/I/61ynxKwrqTL._UF1000,1000_QL80_.jpg" alt="Virgin Coconut Hair Oil">
+        <h3>Virgin Coconut Hair Oil</h3>
+        <p>₹249 - 250ml</p>
+        <p>Strengthens and nourishes your hair naturally.</p>
+        <form action="add_to_cart.php" method="POST">
+          <input type="hidden" name="product" value="Virgin Coconut Hair Oil">
+          <input type="hidden" name="price" value="249">
+          <label for="qty2">Qty:</label>
+          <input type="number" id="qty2" name="quantity" value="1" min="1" required>
+          <button type="submit">Add to Cart</button>
+        </form>
+      </div>
+
+      <!-- Organic Cooking Coconut Oil -->
+      <div class="product">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6g6FQjX0_kkooYT-tCBtDXaEczrNqbqwZYg&s" alt="Organic Cooking Coconut Oil">
+        <h3>Organic Cooking Coconut Oil</h3>
+        <p>₹399 - 1L</p>
+        <p>Perfect for healthy cooking and baking.</p>
+        <form action="add_to_cart.php" method="POST">
+          <input type="hidden" name="product" value="Organic Cooking Coconut Oil">
+          <input type="hidden" name="price" value="399">
+          <label for="qty3">Qty:</label>
+          <input type="number" id="qty3" name="quantity" value="1" min="1" required>
+          <button type="submit">Add to Cart</button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="about">
+    <h2>About Us</h2>
+    <p>
+      CocoPure Naturals is committed to delivering pure, organic coconut oil sourced from the freshest handpicked coconuts. We follow traditional cold-press methods ensuring every drop retains its natural benefits.
+    </p>
+  </section>
+
+  <section class="why-choose">
+    <h2>Why Choose Us</h2>
+    <ul>
+      <li>100% Organic</li>
+      <li>No Chemicals or Additives</li>
+      <li>Handpicked Fresh Coconuts</li>
+      <li>Cold Pressed Extraction</li>
+      <li>Eco-friendly Packaging</li>
+    </ul>
+  </section>
+
+  <section class="testimonials">
+    <h2>Customer Reviews</h2>
+    <blockquote>"Amazing quality oil! My skin and hair have never felt better." – Priya R.</blockquote>
+    <blockquote>"I cook with CocoPure every day. It’s light, fragrant, and healthy." – Arjun D.</blockquote>
+  </section>
+
+  <section class="registration">
+    <h2>Register With Us</h2>
+    <form action="submit.php" method="POST">
+      <input type="text" name="fullname" placeholder="Full Name" required>
+      <input type="email" name="email" placeholder="Email Address" required>
+      <input type="tel" name="mobile" placeholder="Mobile Number" required>
+      <select name="type" required>
+        <option value="">Select Type</option>
+        <option value="Customer">Customer</option>
+        <option value="Distributor">Distributor</option>
+        <option value="Business Partner">Business Partner</option>
+      </select>
+      <textarea name="address" placeholder="Address" required></textarea>
+      <textarea name="message" placeholder="Message or Interest Area (Optional)"></textarea>
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 CocoPure Naturals. All rights reserved.</p>
+  </footer>
+</body>
+</html>
